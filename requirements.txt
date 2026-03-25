@@ -1,0 +1,8 @@
+Flask==3.0.3
+gunicorn==21.2.0
+psutil
+requests
+protobuf
+protobuf_decoder
+pycryptodome
+PyJWT
